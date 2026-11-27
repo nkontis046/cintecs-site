@@ -53,11 +53,10 @@ p { margin: 0; text-wrap: pretty; }
 .hero__note { margin-top: 14px; font-size: 15px; color: rgba(255,255,255,0.7); }
 .hero__phone { align-self: end; justify-self: center; width: min(360px, 100%); }
 
-/* A screenshot: the real app, with the screen's own corners. */
-.shot { border-radius: 13.6% / 6.3%; overflow: hidden; box-shadow: 0 0 0 1px rgba(5,25,43,0.08), 0 24px 60px rgba(5,25,43,0.22); background: #000; }
-.hero .shot { border-bottom-left-radius: 0; border-bottom-right-radius: 0; box-shadow: 0 0 0 1px rgba(255,255,255,0.14), 0 30px 80px rgba(0,0,0,0.45); }
-.hero .shot img { margin-bottom: -18%; }
-.hero__phone { overflow: hidden; }
+/* A screenshot: the real app inside Apple's iPhone 18 Pro, baked into one image. */
+.shot { filter: drop-shadow(0 24px 40px rgba(5, 25, 43, 0.28)); }
+.hero .shot { filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.5)); }
+.hero__phone { padding-bottom: 40px; }
 
 /* Feature rows: words on one side, the screen on the other. */
 .feature { padding: 88px 0; }
